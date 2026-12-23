@@ -1,6 +1,6 @@
 export default {
   ru: {
-    description: "HTML/TS/Vue — с примерами, по делу, без воды",
+    description: "Заметки о веб-разработке: решения задач, примеры кода и полезные инструменты. HTML, CSS, JavaScript, TypeScript, Vue и Vite.",
     avatarAlt: "Аватар {}",
     tagTitle: "Перейти к тегу {}",
     lastUpdated: "Обновлено {}",
@@ -11,7 +11,7 @@ export default {
     goToArticle: "Перейти к оригинальной статье"
   },
   en: {
-    description: "HTML/TS/Vue — with examples, to the point, no fluff",
+    description: "Web development notes: problem-solving, code examples, and useful tools. HTML, CSS, JavaScript, TypeScript, Vue, and Vite.",
     avatarAlt: "{}'s avatar",
     tagTitle: "Go to tag {}",
     lastUpdated: "Last updated {}",

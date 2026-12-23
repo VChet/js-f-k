@@ -4,10 +4,10 @@ layout: home
 
 <div class="home">
   <img src="/images/icon-512x512.png" alt="Logo">
-  <h1>Frontend Blog — with Examples, Straight to the Point, No Fluff</h1>
+  <h1>Practical Web Development Blog</h1>
   <p>
-    Hello! We write about HTML, TypeScript, and Vue: only specific problems, their solutions, and interesting discoveries.
-    Without long introductions, we break down real tasks, share working solutions and libraries.
+    Hello! A collection of notes on web development: solutions to specific problems, useful tools, and insights into their use.
+    HTML, CSS, JavaScript, TypeScript, Vue, Vite, and other technologies — with code examples and ready-to-use solutions.
   </p>
 
   <a href="/en/articles" title="Open the list of articles">Go to articles...</a>

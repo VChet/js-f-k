@@ -3,7 +3,9 @@
 [![vitepress-version][vitepress-img]][vitepress-url]
 [![netlify-status][netlify-status-img]][netlify-status-href]
 
-JS F/k is a modern static blog on VitePress about frontend development. It supports multiple languages, automatic content checking, and RSS feed generation.
+JS F/k is a blog about practical web development. It covers real-world development challenges, ready-to-use solutions, code examples, and useful tools.
+
+Built with VitePress, it includes automated content validation and RSS feed generation.
 
 [![website][website-img]][website-href]
 [![mirror][mirror-img]][mirror-href]
