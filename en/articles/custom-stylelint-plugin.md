@@ -3,7 +3,7 @@ title: "How I wrote my Stylelint plugin"
 description: "How to create a custom Stylelint plugin: from the basic API to autofix support. Parse CSS tokens using PostCSS without manual value replacement."
 date: 2025-07-15
 author: "vchet"
-tags: ["linters"]
+tags: ["css", "linters"]
 ---
 
 # How I wrote my Stylelint plugin
